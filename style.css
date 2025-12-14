@@ -1,0 +1,37 @@
+/* Print Button */
+.print-btn-wrapper {
+  text-align: right;
+  margin-bottom: 15px;
+}
+
+.print-btn {
+  background-color: #2563eb;
+  color: #ffffff;
+  border: none;
+  padding: 8px 16px;
+  font-size: 14px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.print-btn:hover {
+  background-color: #1e40af;
+}
+
+/* Post Styling */
+#print-area {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+}
+
+#print-area img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Hide button in print */
+@media print {
+  .print-btn-wrapper {
+    display: none;
+  }
+}
